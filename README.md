@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Ram Rohith Maringanti  
-### Full Stack Developer • MERN • React • Node.js • PostgreSQL • MongoDB
+### Full Stack Engineer • MERN • React • Node.js • PostgreSQL • MongoDB
 
-🚀 I build production-grade web apps with clean architecture, scalable backends, 
-and modern UI using React, Node.js, Express, PostgreSQL, MongoDB, and cloud deployment tools.
+🚀 I build scalable web applications with clean architecture, performance-optimized backends, 
+and modern UI components using React, Node.js, Express, PostgreSQL, MongoDB, and cloud integration tools.
 
-👨‍🎓 Master's in Computer Science (Full Stack) — University of Central Oklahoma (USA)  
-💼 Experience: Software Engineer @ Genpact | Full Stack Intern @ Newton School  
-📌 Open to Full Stack / Frontend / Backend roles (Hyderabad • Bangalore • Remote)
+👨‍🎓 Master's in Computer Science — University of Central Oklahoma (USA) | GPA: 3.0/4.0  
+💼 Experience: Software Engineer Intern @ Waliin | Frontend Engineer @ Genpact  
+📌 Open to Full Stack / Backend / Frontend roles & PhD Placements |
 
 ---
 
@@ -28,26 +28,26 @@ Git • GitHub • Webpack • Parcel • Netlify • Vercel • Postman • CI/
 
 ## 📚 Featured Projects
 
-### 🍽️ **Food Delivery App (MERN)**  
-A Swiggy-inspired full-stack application.  
-✔ JWT Auth • Cart System • Restaurant Listing • MongoDB Models  
-✔ React + Redux + Tailwind Frontend  
-✔ Express + Node.js Backend  
+### 🚀 **Distributed Rate Limiter & Notification Engine (Flagship System)**  
+An enterprise-grade backend architecture built to research distributed systems and manage asynchronous high-throughput traffic.  
+✔ Sliding-Window Rate Limiting via Redis Sorted Sets • Concurrent Worker Threads  
+✔ Asynchronous Task Message Queue • Fault-Tolerant Exponential Backoff Logic  
+🔗 GitHub: [In Progress - Coming Soon]
+
+---
+
+### 🍽️ **High-Throughput Real-Time Ordering Platform (MERN)**  
+A performance-focused full-stack web application centered around centralized state management and responsive layouts.  
+✔ JWT Authentication • Centralized State Distribution via Redux Core & Context API  
+✔ Optimized Dynamic Routing • MongoDB Relational Models & REST API Architecture  
 🔗 Live: [add link]  
 🔗 GitHub: [add repo link]
 
 ---
 
-### 📄 **Resume Sender App**  
-App that allows users to select resume templates & send customized emails.  
-✔ Dynamic Templates • Email API • Clean UI  
-🔗 GitHub: [add link]
-
----
-
-### 🌦️ **Weather App**  
-Real-time weather information via API.  
-✔ API Integration • Responsive UI  
+### 📄 **Asynchronous Template Dispatcher**  
+A browser-based utility designed to handle client-side dynamic template rendering and transactional mail payload mapping.  
+✔ Client-Side Template Customization • Integrated Mail API Protocols • Robust Error Boundaries  
 🔗 GitHub: [add link]
 
 ---
@@ -67,4 +67,4 @@ Real-time weather information via API.
 
 ---
 
-### ⭐ “I build clean, scalable, and production-ready applications.”  
+### ⭐ “I build clean, scalable, and production-ready applications.”
