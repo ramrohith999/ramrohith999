@@ -28,27 +28,26 @@ Git • GitHub • Webpack • Parcel • Netlify • Vercel • Postman • CI/
 
 ## 📚 Featured Projects
 
-### 🚀 **Distributed Rate Limiter & Notification Engine (Flagship System)**  
-An enterprise-grade backend architecture built to research distributed systems and manage asynchronous high-throughput traffic.  
-✔ Sliding-Window Rate Limiting via Redis Sorted Sets • Concurrent Worker Threads  
-✔ Asynchronous Task Message Queue • Fault-Tolerant Exponential Backoff Logic  
-🔗 GitHub: [In Progress - Coming Soon]
+---
+🎥 YouTube Clone (Live)
+
+A full-stack YouTube-inspired video platform featuring authentication, channel management, video uploads, comments, likes/dislikes, dark mode, search, filters, and responsive design.
+
+Tech Stack: React, Redux Toolkit, Node.js, Express.js, MongoDB Atlas, JWT, Tailwind CSS, Render, Vercel
+
+🔗 Live Demo: https://youtubeclone-alpha-jade.vercel.app/
+
+🔗 Repository: https://github.com/ramrohith999/youtube-clone
 
 ---
 
-### 🍽️ **High-Throughput Real-Time Ordering Platform (MERN)**  
-A performance-focused full-stack web application centered around centralized state management and responsive layouts.  
-✔ JWT Authentication • Centralized State Distribution via Redux Core & Context API  
-✔ Optimized Dynamic Routing • MongoDB Relational Models & REST API Architecture  
-🔗 Live: [add link]  
-🔗 GitHub: [add repo link]
+### 🛒 ShoppyGlobe E-Commerce Platform
 
----
+A modern e-commerce application with product browsing, cart management, category filtering, Redux state management, and responsive UI.
 
-### 📄 **Asynchronous Template Dispatcher**  
-A browser-based utility designed to handle client-side dynamic template rendering and transactional mail payload mapping.  
-✔ Client-Side Template Customization • Integrated Mail API Protocols • Robust Error Boundaries  
-🔗 GitHub: [add link]
+Tech Stack: React, Redux Toolkit, JavaScript, REST APIs, Tailwind CSS
+🔗 GitHub backend: https://github.com/ramrohith999/shoppyglobe-backend
+🔗 GitHub frontend: https://github.com/ramrohith999/shoppyglobe
 
 ---
 
